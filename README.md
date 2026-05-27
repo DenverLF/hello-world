@@ -10,7 +10,7 @@ Run the greeter:
 python hello.py
 ```
 
-## Contibuting
+## Contributing
 
 1. Fork the repo
 2. Create a feature branch
